@@ -1,0 +1,101 @@
+customer_id,name,email,city,signup_date
+1,Allison Hill,user1@example.com,Port Mikeside,2025-08-15
+2,Noah Rhodes,user2@example.com,South David,2025-11-02
+3,Angie Henderson,user3@example.com,Michaelton,2025-04-15
+4,Daniel Wagner,user4@example.com,Jasonbury,2025-10-07
+5,Cristian Santos,user5@example.com,West Kimberlychester,2025-07-15
+6,Connie Lawrence,user6@example.com,East Michelle,2025-09-19
+7,Abigail Shaffer,user7@example.com,South Angel,2025-10-15
+8,Gina Moore,user8@example.com,Kimberlychester,2025-07-21
+9,Gabrielle Davis,user9@example.com,West Erik,2025-07-05
+10,Ryan Munoz,user10@example.com,South Monicafort,2025-11-15
+11,Monica Herrera,user11@example.com,East Lisa,2025-01-18
+12,Jamie Arnold,user12@example.com,Baileybury,2025-02-17
+13,Lisa Hensley,user13@example.com,North Donna,2025-05-06
+14,Michele Williams,user14@example.com,Murphyland,2025-04-08
+15,Dylan Miller,user15@example.com,Michaelhaven,2025-06-18
+16,Brian Ramirez,user16@example.com,Frazierside,2025-10-07
+17,Holly Wood,user17@example.com,Sheilaville,2025-04-16
+18,Derek Zuniga,user18@example.com,Gregoryview,2025-05-10
+19,Lisa Jackson,user19@example.com,North Candacestad,2025-09-26
+20,Carla Gray,user20@example.com,Samuelhaven,2025-08-25
+21,Margaret Hawkins DDS,user21@example.com,South Rachelborough,2025-06-04
+22,Patty Perez,user22@example.com,Bradleychester,2025-07-14
+23,Ethan Adams,user23@example.com,New Saraside,2025-08-14
+24,Tommy Walter,user24@example.com,West Ryan,2025-08-06
+25,Matthew Foster,user25@example.com,Cindyville,2025-05-25
+26,Judy Baker,user26@example.com,Williamchester,2025-06-26
+27,Justin Baker,user27@example.com,Richardport,2025-10-28
+28,Stephanie Ross,user28@example.com,East Robert,2025-08-13
+29,Zachary Hicks,user29@example.com,Byrdburgh,2025-05-20
+30,Anthony Rodriguez,user30@example.com,Richardtown,2025-05-28
+31,Rebecca Henderson,user31@example.com,Justinchester,2025-10-11
+32,James Ferrell,user32@example.com,Stevenmouth,2025-07-07
+33,Tricia Valencia,user33@example.com,New Thomas,2025-04-27
+34,Nathan Maldonado,user34@example.com,Lake Christopher,2025-05-11
+35,Debra Davidson,user35@example.com,Clarencebury,2025-04-19
+36,Jeffrey Chavez,user36@example.com,Jeffreyborough,2025-04-11
+37,Sherri Baker,user37@example.com,North Brandon,2025-02-27
+38,Cassandra Gaines,user38@example.com,Carrland,2025-10-19
+39,Elizabeth Fowler,user39@example.com,Perryshire,2025-03-27
+40,Brittany Farmer,user40@example.com,Lake Heather,2025-05-14
+41,Paula Moreno,user41@example.com,Rossberg,2025-02-27
+42,Fred Smith,user42@example.com,Port Michelleville,2025-10-27
+43,Sherry Decker,user43@example.com,Robinsonhaven,2025-08-08
+44,Anthony Humphrey,user44@example.com,Williamsbury,2025-11-04
+45,Angelica Tucker,user45@example.com,South Dennismouth,2025-10-07
+46,Philip Cannon,user46@example.com,Stephaniemouth,2025-03-24
+47,John Pierce,user47@example.com,Rivasside,2025-03-27
+48,Shane Henderson,user48@example.com,Merrittfort,2025-04-06
+49,Joshua Blair,user49@example.com,Greenbury,2025-10-25
+50,Eric Carney,user50@example.com,Katiehaven,2025-07-19
+51,Jessica Holmes,user51@example.com,Simsview,2025-04-29
+52,Danny Morgan,user52@example.com,Jonesport,2025-10-20
+53,Crystal Robinson,user53@example.com,West Matthew,2025-08-28
+54,Mark Perez,user54@example.com,East Edwardfurt,2025-11-03
+55,Shannon Jones,user55@example.com,Lake Jason,2025-08-03
+56,Michael Lewis,user56@example.com,Russellside,2025-08-31
+57,Timothy Duncan,user57@example.com,Perryborough,2025-05-01
+58,Richard Aguirre,user58@example.com,Priceshire,2025-02-20
+59,Brent Jordan,user59@example.com,Port Nicoleshire,2025-12-01
+60,John Daniel,user60@example.com,Woodsstad,2025-03-28
+61,Victoria Garcia,user61@example.com,Karenchester,2025-05-07
+62,Gerald Hensley,user62@example.com,South Jeffrey,2025-04-10
+63,Connor West,user63@example.com,Tuckerfurt,2025-06-01
+64,Donald Wright,user64@example.com,Elizabethfurt,2025-03-22
+65,Jessica Callahan,user65@example.com,Port Tanner,2025-05-09
+66,Amber Kidd,user66@example.com,New Amanda,2025-01-17
+67,Tracy House,user67@example.com,Vargastown,2025-10-13
+68,Carol Tucker,user68@example.com,Lake Roymouth,2025-08-07
+69,James Brown,user69@example.com,North Jorge,2025-03-02
+70,William Baker,user70@example.com,Jasonmouth,2025-04-28
+71,Jordan Henderson,user71@example.com,Kathleenfurt,2025-01-29
+72,Whitney Peters,user72@example.com,Karenchester,2025-02-02
+73,Brittney Phillips,user73@example.com,Maryfort,2025-08-14
+74,Lauren Daniels,user74@example.com,Lake Amberstad,2025-05-05
+75,Amy Silva,user75@example.com,Lake Casey,2025-10-09
+76,Sarah Moore,user76@example.com,Port Anthonybury,2025-03-02
+77,Angela Lopez,user77@example.com,Port Andrew,2025-09-16
+78,Megan Young,user78@example.com,East David,2025-12-15
+79,Steve Sanchez,user79@example.com,New Staciemouth,2025-10-31
+80,Lisa Barnes,user80@example.com,Katieburgh,2025-07-21
+81,Kelly Donovan,user81@example.com,Port Loriport,2025-02-20
+82,Mike Allen,user82@example.com,New Anthonyport,2025-12-16
+83,Michael Evans,user83@example.com,Sandersborough,2025-01-16
+84,Paul Jones,user84@example.com,New Hannahbury,2025-08-22
+85,Zachary Ferrell,user85@example.com,Lake Kendraville,2025-05-02
+86,Daniel Baker,user86@example.com,West Amandastad,2025-07-13
+87,Shirley Suarez,user87@example.com,New Deborahtown,2025-07-16
+88,Christopher Bass,user88@example.com,Shortville,2025-07-02
+89,Lisa Archer,user89@example.com,Yumouth,2025-05-24
+90,Aimee Montoya,user90@example.com,South Gregory,2025-03-24
+91,Matthew Mcmillan,user91@example.com,Christinaside,2025-01-31
+92,Brian Rodriguez,user92@example.com,Marshallshire,2025-04-20
+93,Denise Jacobs,user93@example.com,Marcusbury,2026-01-12
+94,Christina Walters,user94@example.com,West Nicolebury,2025-12-12
+95,John Whitehead,user95@example.com,Hudsonfurt,2025-07-16
+96,Anna Henderson,user96@example.com,Anthonymouth,2025-02-25
+97,Aaron Wise,user97@example.com,South Jason,2025-11-27
+98,Deborah Figueroa,user98@example.com,Matthewview,2025-02-06
+99,Jessica Smith,user99@example.com,New Stacyland,2025-06-16
+100,Stephen Mckee,user100@example.com,Lake Richard,2025-07-21
