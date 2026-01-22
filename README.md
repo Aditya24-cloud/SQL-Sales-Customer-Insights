@@ -31,4 +31,26 @@ All data is stored as CSV files in the `data/` folder.
 - City-level customer insights
 - Month-over-month revenue growth
 
+---
+
+## 📊 Power BI Dashboard
+
+The Power BI dashboard was created using the analyzed SQL data to provide
+high-level insights for stakeholders.
+
+### Key Metrics & Insights
+- Total Revenue
+- Total Orders
+- Monthly Revenue Trend
+- Top Products by Sales
+- Customer Purchase Distribution
+
+### Dashboard Preview
+![Dashboard Overview](Screenshots/Dashboard_overview.png)
+
+### Tools Used
+- Power BI
+- DAX
+
+
 ## 📁 Project Structure
